@@ -18,6 +18,7 @@ Tables in the wiki:
 
 #### Heading 4
 
+[example@gmail.com](mailto:example@gmail.com)
 
 
 Welcome to the tech.writing_sample wiki!
